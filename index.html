@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trendworks – Blocked Drain Specialists Melbourne | 24/7 Emergency</title>
+  <meta name="description" content="Melbourne's blocked drain specialists. Fast 24/7 response for blocked sewer drains, stormwater drains, CCTV inspections & high-pressure jetting across Eastern Melbourne." />
+  <meta name="keywords" content="blocked drain Melbourne, emergency blocked drain, sewer drain blocked, stormwater drain, CCTV drain inspection, high pressure jetting, tree roots drain, drain specialist eastern suburbs" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0d1b2a;
+      --navy-mid: #1a2e45;
+      --orange: #f47c20;
+      --orange-dark: #d96a10;
+      --white: #ffffff;
+      --off-white: #f5f7fa;
+      --text: #1a1a2e;
+      --text-muted: #5a6a7a;
+      --border: #e2e8f0;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.6;
+    }
+
+    /* ── STICKY HEADER ── */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--navy);
+      padding: 0 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 64px;
+      box-shadow: 0 2px 16px rgba(0,0,0,0.3);
+    }
+
+    .logo {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .logo-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: -0.3px;
+    }
+
+    .logo-tagline {
+      font-size: 10px;
+      font-weight: 500;
+      color: var(--orange);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+    }
+
+    .header-cta {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .header-cta .badge {
+      background: rgba(244,124,32,0.15);
+      color: var(--orange);
+      font-size: 11px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 20px;
+      border: 1px solid rgba(244,124,32,0.3);
+      display: none;
+    }
+
+    @media (min-width: 480px) { .header-cta .badge { display: block; } }
+
+    .btn-call {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 700;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      transition: background 0.2s;
+      white-space: nowrap;
+    }
+
+    .btn-call:hover { background: var(--orange-dark); }
+
+    .btn-call svg { width: 16px; height: 16px; flex-shrink: 0; }
+
+    /* ── HERO ── */
+    .hero {
+      background: var(--navy);
+      color: var(--white);
+      padding: 64px 24px 72px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse at 70% 50%, rgba(244,124,32,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    @media (min-width: 768px) {
+      .hero-inner { grid-template-columns: 1fr 1fr; }
+    }
+
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .hero-trust-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.4; }
+    }
+
+    .hero-trust span {
+      font-size: 13px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.5px;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 52px);
+      font-weight: 900;
+      line-height: 1.1;
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 em {
+      font-style: normal;
+      color: var(--orange);
+    }
+
+    .hero-sub {
+      font-size: 18px;
+      color: rgba(255,255,255,0.75);
+      margin-bottom: 28px;
+      max-width: 500px;
+      line-height: 1.6;
+    }
+
+    .hero-checklist {
+      list-style: none;
+      margin-bottom: 36px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .hero-checklist li {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 500;
+      color: rgba(255,255,255,0.85);
+    }
+
+    .hero-checklist li::before {
+      content: '✓';
+      color: var(--orange);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 800;
+      padding: 16px 28px;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.2s, transform 0.1s;
+      box-shadow: 0 4px 20px rgba(244,124,32,0.35);
+    }
+
+    .btn-primary:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .btn-primary svg { width: 20px; height: 20px; }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: transparent;
+      color: rgba(255,255,255,0.8);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 14px 20px;
+      border-radius: 10px;
+      border: 1.5px solid rgba(255,255,255,0.2);
+      text-decoration: none;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-secondary:hover { border-color: rgba(255,255,255,0.5); color: var(--white); }
+
+    /* Hero image */
+    .hero-image {
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 20px 60px rgba(0,0,0,0.4);
+      aspect-ratio: 4/3;
+      position: relative;
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .hero-image-badge {
+      position: absolute;
+      bottom: 16px;
+      left: 16px;
+      background: rgba(13,27,42,0.9);
+      border: 1px solid rgba(244,124,32,0.4);
+      color: var(--white);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 8px 14px;
+      border-radius: 8px;
+      backdrop-filter: blur(8px);
+    }
+
+    .hero-image-badge span { color: var(--orange); }
+
+    /* ── TRUST BAR ── */
+    .trust-bar {
+      background: var(--orange);
+      padding: 14px 24px;
+    }
+
+    .trust-bar-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px 40px;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--white);
+      font-size: 14px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .trust-item svg { width: 18px; height: 18px; opacity: 0.9; }
+
+    /* ── SECTION SHARED ── */
+    section { padding: 72px 24px; }
+
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+
+    .section-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--orange);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-size: clamp(26px, 4vw, 40px);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .section-body {
+      font-size: 16px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      max-width: 680px;
+    }
+
+    /* ── ABOUT / INTRO ── */
+    .about {
+      background: var(--off-white);
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .about-grid { grid-template-columns: 1.2fr 1fr; }
+    }
+
+    .about-text p { margin-bottom: 16px; font-size: 16px; color: var(--text-muted); line-height: 1.75; }
+    .about-text p:last-child { margin-bottom: 0; }
+
+    .about-text strong { color: var(--text); }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .stat-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .stat-number {
+      font-size: 32px;
+      font-weight: 900;
+      color: var(--orange);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    /* ── SERVICES ── */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+      margin-top: 48px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      transition: border-color 0.2s, box-shadow 0.2s, transform 0.2s;
+    }
+
+    .service-card:hover {
+      border-color: var(--orange);
+      box-shadow: 0 8px 30px rgba(244,124,32,0.12);
+      transform: translateY(-2px);
+    }
+
+    .service-icon {
+      width: 48px;
+      height: 48px;
+      background: rgba(244,124,32,0.1);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 16px;
+    }
+
+    .service-icon svg { width: 24px; height: 24px; color: var(--orange); }
+
+    .service-card h3 {
+      font-size: 17px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .service-card p {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    /* ── HOW IT WORKS ── */
+    .process { background: var(--navy); color: var(--white); }
+    .process .section-title { color: var(--white); }
+    .process .section-body { color: rgba(255,255,255,0.65); }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+      gap: 24px;
+      margin-top: 48px;
+    }
+
+    .step {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      padding: 28px;
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 14px;
+    }
+
+    .step-number {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 1.5px;
+      color: var(--orange);
+      text-transform: uppercase;
+    }
+
+    .step h3 {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .step p {
+      font-size: 14px;
+      color: rgba(255,255,255,0.6);
+      line-height: 1.6;
+    }
+
+    /* ── GALLERY ── */
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+      margin-top: 48px;
+    }
+
+    .gallery-item {
+      border-radius: 12px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      position: relative;
+      background: #e2e8f0;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s;
+    }
+
+    .gallery-item:hover img { transform: scale(1.03); }
+
+    .gallery-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: linear-gradient(to top, rgba(13,27,42,0.85), transparent);
+      color: var(--white);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 28px 14px 12px;
+    }
+
+    /* ── AREAS ── */
+    .areas { background: var(--off-white); }
+
+    .suburbs-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 32px;
+    }
+
+    .suburb-tag {
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 30px;
+    }
+
+    /* ── CONTACT ── */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 48px;
+      margin-top: 48px;
+      align-items: start;
+    }
+
+    @media (min-width: 768px) {
+      .contact-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    .contact-info {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .contact-card {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      padding: 20px;
+      background: var(--off-white);
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+    }
+
+    .contact-card-icon {
+      width: 44px;
+      height: 44px;
+      background: rgba(244,124,32,0.1);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .contact-card-icon svg { width: 22px; height: 22px; color: var(--orange); }
+
+    .contact-card h4 {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .contact-card a, .contact-card p {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+      text-decoration: none;
+    }
+
+    .contact-card a:hover { color: var(--orange); }
+
+    /* FORM */
+    .contact-form {
+      background: var(--off-white);
+      border: 1.5px solid var(--border);
+      border-radius: 16px;
+      padding: 32px;
+    }
+
+    .contact-form h3 {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 24px;
+      color: var(--text);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 16px;
+      border: 1.5px solid var(--border);
+      border-radius: 8px;
+      font-size: 15px;
+      font-family: inherit;
+      background: var(--white);
+      color: var(--text);
+      transition: border-color 0.2s;
+      outline: none;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus { border-color: var(--orange); }
+
+    .form-group textarea { resize: vertical; min-height: 100px; }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 16px;
+      font-weight: 800;
+      padding: 16px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      transition: background 0.2s;
+      margin-top: 8px;
+      font-family: inherit;
+    }
+
+    .btn-submit:hover { background: var(--orange-dark); }
+
+    .form-note {
+      font-size: 12px;
+      color: var(--text-muted);
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    /* Success message */
+    #form-success {
+      display: none;
+      background: #f0fdf4;
+      border: 1.5px solid #86efac;
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      color: #166534;
+      font-size: 15px;
+      font-weight: 600;
+      margin-top: 16px;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.6);
+      padding: 40px 24px;
+      text-align: center;
+    }
+
+    footer .footer-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    footer .footer-logo {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 8px;
+    }
+
+    footer .footer-tagline {
+      font-size: 13px;
+      color: var(--orange);
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    footer .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 20px;
+    }
+
+    footer .footer-links a {
+      color: rgba(255,255,255,0.6);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    footer .footer-links a:hover { color: var(--white); }
+
+    footer .copyright {
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+    }
+
+    /* ── FLOATING CALL BUTTON (mobile) ── */
+    .float-call {
+      display: none;
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      z-index: 200;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 15px;
+      font-weight: 800;
+      padding: 14px 22px;
+      border-radius: 50px;
+      text-decoration: none;
+      box-shadow: 0 6px 24px rgba(244,124,32,0.5);
+      align-items: center;
+      gap: 8px;
+      transition: background 0.2s, transform 0.1s;
+    }
+
+    .float-call:hover { background: var(--orange-dark); transform: scale(1.03); }
+    .float-call svg { width: 18px; height: 18px; }
+
+    @media (max-width: 640px) {
+      .float-call { display: flex; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- STICKY HEADER -->
+<header>
+  <div class="logo">
+    <span class="logo-name">Trendworks</span>
+    <span class="logo-tagline">Drain Specialists</span>
+  </div>
+  <div class="header-cta">
+    <span class="badge">24/7 Emergency</span>
+    <a href="tel:0425702994" class="btn-call">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+      </svg>
+      Call Now
+    </a>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-trust">
+        <div class="hero-trust-dot"></div>
+        <span>Available Now · Metro Melbourne</span>
+      </div>
+      <h1>Blocked Drains Cleared <em>Fast</em> — 24/7 Across Melbourne</h1>
+      <p class="hero-sub">Blocked sewer? Stormwater overflowing? Internal drain backing up? We get there fast, diagnose the problem, and fix it.</p>
+      <ul class="hero-checklist">
+        <li>Sewer blockages</li>
+        <li>Stormwater drains</li>
+        <li>CCTV drain inspections</li>
+        <li>High-pressure jetting</li>
+        <li>Tree root removal</li>
+        <li>Residential & commercial</li>
+      </ul>
+      <div class="hero-buttons">
+        <a href="tel:0425702994" class="btn-primary">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+          </svg>
+          Call Now – 24/7 Emergency
+        </a>
+        <a href="#contact" class="btn-secondary">Get a Quote</a>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="images/hero.jpg" alt="Trendworks drain specialist tools on site — blue jetter hose reel ready for work" />
+      <div class="hero-image-badge">
+        <span>High-pressure jetting</span> · Eastern Melbourne
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-bar-inner">
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+      </svg>
+      Fast Response · 24/7
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/>
+      </svg>
+      Honest Pricing
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      CCTV Camera Inspections
+    </div>
+    <div class="trust-item">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/>
+      </svg>
+      Metro Melbourne Coverage
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section class="about">
+  <div class="section-inner">
+    <div class="about-grid">
+      <div class="about-text">
+        <p class="section-label">Melbourne Blocked Drain Specialists</p>
+        <h2 class="section-title">When Drains Stop Flowing, Fast Action Matters</h2>
+        <p>We specialise in blocked drains across Metro Melbourne, helping homeowners, businesses, body corporates and commercial properties quickly resolve sewer, stormwater and internal drain issues.</p>
+        <p>Using <strong>high-pressure drain jetting</strong> and <strong>CCTV drain camera inspections</strong>, we identify the cause of blockages fast — whether it's tree roots, collapsed pipes, grease build-up or general debris. We get to the root of the problem (literally) and fix it properly.</p>
+        <p>From emergency blocked drains to ongoing drainage issues, we provide fast, reliable service across Melbourne's eastern suburbs and wider metro area with practical solutions that get your system flowing again.</p>
+        <p><strong>Available 24/7 for urgent drain emergencies.</strong></p>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">24/7</div>
+          <div class="stat-label">Emergency Response</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">Same<br/>Day</div>
+          <div class="stat-label">Service Available</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">CCTV</div>
+          <div class="stat-label">Camera Inspections</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">Res +<br/>Com</div>
+          <div class="stat-label">Residential & Commercial</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-inner">
+    <p class="section-label">What We Do</p>
+    <h2 class="section-title">Our Drain Services</h2>
+    <p class="section-body">No matter the type of blockage or drainage issue, we have the equipment and experience to diagnose and resolve it quickly.</p>
+
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>
+          </svg>
+        </div>
+        <h3>Blocked Sewer Drains</h3>
+        <p>Backed up toilets, slow-draining fixtures, or sewage smells? We clear blocked sewer lines fast using high-pressure jetting and specialist tools.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="12" y1="2" x2="12" y2="22"/><path d="M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/>
+          </svg>
+        </div>
+        <h3>Blocked Stormwater Drains</h3>
+        <p>Water pooling after rain, overflowing stormwater pits or blocked pipes causing flooding — we unblock and restore stormwater flow quickly.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="3" y1="15" x2="21" y2="15"/><line x1="9" y1="3" x2="9" y2="21"/><line x1="15" y1="3" x2="15" y2="21"/>
+          </svg>
+        </div>
+        <h3>Internal Household Drains</h3>
+        <p>Blocked kitchen sink, bathroom drain or laundry? We clear internal blockages quickly with minimal disruption to your home.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          </svg>
+        </div>
+        <h3>CCTV Drain Camera Inspections</h3>
+        <p>Can't find the blockage? We insert a live camera directly into your pipes to pinpoint exactly what's causing the problem — roots, cracks, or build-up.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+          </svg>
+        </div>
+        <h3>High-Pressure Drain Jetting</h3>
+        <p>Our high-pressure jetter cuts through stubborn blockages including grease, tree roots and compacted debris that rod-based methods can't shift.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+          </svg>
+        </div>
+        <h3>Tree Root Removal</h3>
+        <p>Tree roots are one of the most common causes of drain blockages in Melbourne. We remove root invasions and restore full pipe flow.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+        </div>
+        <h3>Drain Problem Diagnostics</h3>
+        <p>Not sure what's wrong? We diagnose the issue, explain it clearly, and give you an honest picture of what's needed — no upselling, no jargon.</p>
+      </div>
+
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/>
+          </svg>
+        </div>
+        <h3>Commercial & Body Corporate</h3>
+        <p>Drainage issues at a commercial property, body corporate or rental? We work with property managers and businesses across Metro Melbourne.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="process">
+  <div class="section-inner">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-title">Simple Process, Fast Results</h2>
+    <p class="section-body">From your first call to a flowing drain — here's how we work.</p>
+    <div class="steps">
+      <div class="step">
+        <div class="step-number">Step 01</div>
+        <h3>Call or Send a Message</h3>
+        <p>Tell us what's happening. We'll ask a few quick questions to understand the problem and get a crew to you fast.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">Step 02</div>
+        <h3>We Show Up Quickly</h3>
+        <p>Fast response across Eastern Melbourne. For emergencies, we prioritise getting on-site same day or sooner.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">Step 03</div>
+        <h3>Diagnose the Blockage</h3>
+        <p>We assess the situation on-site — visually or with CCTV camera if needed — to find the exact cause of the problem.</p>
+      </div>
+      <div class="step">
+        <div class="step-number">Step 04</div>
+        <h3>Clear It. Done.</h3>
+        <p>High-pressure jetting, root cutting, or manual clearing — we fix the blockage properly and leave your drain flowing.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY / WORK -->
+<section id="work">
+  <div class="section-inner">
+    <p class="section-label">Recent Work</p>
+    <h2 class="section-title">Real Jobs, Real Results</h2>
+    <p class="section-body">From completely blocked sewer pipes to tree roots filling drains — here's what we deal with every day.</p>
+    <div class="gallery-grid">
+
+      <div class="gallery-item">
+        <img src="images/blocked-pipe-sludge.jpg" alt="Completely blocked drain pipe packed solid with sludge and debris" />
+        <div class="gallery-caption">Completely blocked sewer pipe — solid sludge</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/jetting-external.jpg" alt="High-pressure drain jetting on external blocked drain" />
+        <div class="gallery-caption">High-pressure jetting on external drain blockage</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/jetting-indoor-kitchen.jpg" alt="Indoor kitchen drain unblocking with pressure jetter" />
+        <div class="gallery-caption">Kitchen drain unblocking — internal household</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/jetting-brick-wall.jpg" alt="Stormwater drain jetting near brick wall" />
+        <div class="gallery-caption">Stormwater drain cleared near building</div>
+      </div>
+
+      <div class="gallery-item">
+        <img src="images/cctv-tree-roots.jpg" alt="CCTV drain camera inspection showing tree roots blocking pipe" />
+        <div class="gallery-caption">CCTV inspection — tree roots filling the pipe</div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- AREAS -->
+<section class="areas">
+  <div class="section-inner">
+    <p class="section-label">Service Area</p>
+    <h2 class="section-title">Servicing Melbourne's Eastern Suburbs & Metro Area</h2>
+    <p class="section-body">We provide blocked drain services across Melbourne's eastern suburbs and wider metro area. Available 24/7 for urgent drain emergencies.</p>
+    <div class="suburbs-grid">
+      <span class="suburb-tag">Whitehorse</span>
+      <span class="suburb-tag">Manningham</span>
+      <span class="suburb-tag">Maroondah</span>
+      <span class="suburb-tag">Knox</span>
+      <span class="suburb-tag">Boroondara</span>
+      <span class="suburb-tag">Nunawading</span>
+      <span class="suburb-tag">Ringwood</span>
+      <span class="suburb-tag">Doncaster</span>
+      <span class="suburb-tag">Mitcham</span>
+      <span class="suburb-tag">Croydon</span>
+      <span class="suburb-tag">Box Hill</span>
+      <span class="suburb-tag">Balwyn</span>
+      <span class="suburb-tag">Templestowe</span>
+      <span class="suburb-tag">Warranwood</span>
+      <span class="suburb-tag">Wantirna</span>
+      <span class="suburb-tag">Glen Waverley</span>
+      <span class="suburb-tag">Hawthorn</span>
+      <span class="suburb-tag">Camberwell</span>
+      <span class="suburb-tag">+ Surrounding Areas</span>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-inner">
+    <p class="section-label">Get Help Now</p>
+    <h2 class="section-title">Call or Send Us a Message</h2>
+    <p class="section-body">For urgent drain emergencies, call directly — we respond fast. For quotes or non-urgent enquiries, use the form below.</p>
+
+    <div class="contact-grid">
+
+      <div class="contact-info">
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Phone — 24/7 Emergency</h4>
+            <a href="tel:0425702994">0425 702 994</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:info@trendworks.com.au">info@trendworks.com.au</a>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><circle cx="12" cy="11" r="3"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Service Area</h4>
+            <p>Metro Melbourne — Eastern Suburbs & Wider Area</p>
+          </div>
+        </div>
+
+        <div class="contact-card">
+          <div class="contact-card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div>
+            <h4>Hours</h4>
+            <p>24 hours / 7 days — including public holidays</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <h3>Request a Quote or Callback</h3>
+        <form id="quoteForm" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="John Smith" required />
+            </div>
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="04XX XXX XXX" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="suburb">Your Suburb</label>
+            <input type="text" id="suburb" name="suburb" placeholder="e.g. Ringwood, Box Hill" />
+          </div>
+          <div class="form-group">
+            <label for="service">Type of Issue</label>
+            <select id="service" name="service">
+              <option value="">Select an issue…</option>
+              <option>Blocked sewer drain</option>
+              <option>Blocked stormwater drain</option>
+              <option>Blocked internal drain (kitchen/bathroom)</option>
+              <option>CCTV drain inspection</option>
+              <option>Tree roots in drain</option>
+              <option>Emergency — drain overflowing now</option>
+              <option>Not sure — need diagnosis</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="message">Tell Us More (optional)</label>
+            <textarea id="message" name="message" placeholder="Any extra details about the problem…"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p class="form-note">For urgent issues, please call — we respond much faster by phone.</p>
+        </form>
+        <div id="form-success">
+          ✓ Message received! We'll be in touch shortly. For urgent issues, please call directly.
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-logo">Trendworks</div>
+    <div class="footer-tagline">Blocked Drain Specialists · Metro Melbourne</div>
+    <div class="footer-links">
+      <a href="#services">Services</a>
+      <a href="#work">Our Work</a>
+      <a href="#contact">Contact</a>
+      <a href="tel:0425702994">Call 24/7</a>
+    </div>
+    <p class="copyright">© 2026 Trendworks. All rights reserved. · Serving Melbourne's Eastern Suburbs & Metro Area</p>
+  </div>
+</footer>
+
+<!-- FLOATING CALL BUTTON (mobile) -->
+<a href="tel:0425702994" class="float-call">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/>
+  </svg>
+  Call Now
+</a>
+
+<script>
+  const form = document.getElementById('quoteForm');
+  const success = document.getElementById('form-success');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const data = new FormData(form);
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: data,
+        headers: { 'Accept': 'application/json' }
+      });
+      if (res.ok) {
+        form.style.display = 'none';
+        success.style.display = 'block';
+      } else {
+        alert('Something went wrong. Please call us directly on 0425 702 994.');
+      }
+    } catch {
+      alert('Something went wrong. Please call us directly on 0425 702 994.');
+    }
+  });
+</script>
+
+</body>
+</html>
